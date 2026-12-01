@@ -1,14 +1,13 @@
 <h1>
-  Oi 👋 eu sou a Giselle
+  Desenvolvedora Full-Stack
 </h1>
 
 <p>
-  Desenvolvedora Full-Stack | 🎯 
   <a href="https://gisellehoekveld.tech" target="_blank">
     Meu Portfólio
   </a>
 </p>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 React • TypeScript • Next.js • Node.js • React Native • Tailwind CSS • PostgreSQL • Docker
