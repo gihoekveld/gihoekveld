@@ -15,7 +15,7 @@
 
 <p>
   🔗 Conecte-se comigo no 
-  <a href="https://www.linkedin.com/in/giselle-hoekveld-1b8081142/" target="_blank">
+  <a href="https://www.linkedin.com/in/giselle-hoekveld/" target="_blank">
     LinkedIn
   </a>
 </p>
