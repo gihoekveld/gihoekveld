@@ -1,5 +1,5 @@
 <h1>
-  Desenvolvedora Full-Stack
+  Desenvolvedora de Software
 </h1>
 
 <p>
