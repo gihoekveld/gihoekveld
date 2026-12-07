@@ -10,7 +10,7 @@
 
 ### Sobre mim
 
-Atuo há **5 anos** no desenvolvimento, evolução e manutenção de plataformas web e mobile em produção — de sistemas legados a produtos completos construídos do zero ao deploy.
+Atuo no desenvolvimento, evolução e manutenção de plataformas web e mobile em produção — de sistemas legados a produtos completos construídos do zero ao deploy.
 
 - 🏗️ **Arquitetura & Backend:** APIs REST, arquitetura em camadas desacopladas, microsserviços serverless/edge, processamento assíncrono por filas e regras complexas de negócio (pagamentos, assinaturas recorrentes, split de repasses e integrações BaaS).
 - 📱 **Web & Mobile:** Construção de painéis administrativos, checkouts, sites públicos e aplicativos Android/iOS.
