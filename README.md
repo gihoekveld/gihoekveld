@@ -1,6 +1,6 @@
 # Olá, eu sou a Giselle Hoekveld Silva 👋
 
-**Desenvolvedora de Software Fullstack (Web & Mobile)** com foco em **Backend, Arquitetura e Produtos em Produção**.
+**Desenvolvedora de Software** com foco em **Backend, Arquitetura e Regras de Negócio** — com vivência prática também em frontend web e mobile.
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gisellehoekveld.tech-9d174d?style=for-the-badge&logo=vercel&logoColor=white)](https://gisellehoekveld.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-giselle--hoekveld-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giselle-hoekveld)
@@ -10,7 +10,7 @@
 
 ### Sobre mim
 
-Atuo no desenvolvimento, evolução e manutenção de plataformas web e mobile em produção — de sistemas legados a produtos completos construídos do zero ao deploy.
+Atuo no desenvolvimento, evolução e manutenção de sistemas em produção — de aplicações legadas a produtos completos construídos do zero ao deploy — com foco principal em backend e regras de negócio, somado à vivência nas demais camadas da aplicação (web e mobile).
 
 - 🏗️ **Arquitetura & Backend:** APIs REST, arquitetura em camadas desacopladas, microsserviços serverless/edge, processamento assíncrono por filas e regras complexas de negócio (pagamentos, assinaturas recorrentes, split de repasses e integrações BaaS).
 - 📱 **Web & Mobile:** Construção de painéis administrativos, checkouts, sites públicos e aplicativos Android/iOS.
@@ -48,21 +48,12 @@ Atuo no desenvolvimento, evolução e manutenção de plataformas web e mobile e
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### Projetos Públicos & Portfólio
-
-| Projeto | Descrição | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Portfólio em Timelines** | Histórico técnico detalhado dos meus projetos profissionais em produção, acadêmicos, hackathon e open source. | React, TypeScript, Tailwind CSS, Cloudflare | [Acessar site](https://gisellehoekveld.tech) |
-| **Paróquia São José (Open Source)** | Plataforma institucional completa (API, painel administrativo e site público) com gestão de comunidades, pastorais, calendário, horários de missa, OpenAPI e testes automatizados. | TypeScript, Hono, Cloudflare Workers/D1/R2, Next.js, Vitest | [Site](https://paroquiasaojosecaragua.org.br/) · [Código](https://github.com/paroquia-sao-jose-caragua) |
-| **Sistema Integrado de Vagas Escolares (SIVE)** | API Backend REST desenvolvida no IFSP, estruturada em camadas (Controllers, Services, Repositories e DTOs) com banco relacional. | Java, Spring Boot, SQL | [Código](https://github.com/Sistema-Integrado-de-Vagas-Escolares/backend) |
-
-> 💡 Grande parte da minha atuação profissional dos últimos anos (plataforma de pagamentos, assinaturas, filas assíncronas e apps mobile em produção) está em repositórios privados — você pode ver o detalhamento arquitetural de cada projeto no meu [portfólio](https://gisellehoekveld.tech).
+> 💡 Grande parte da minha atuação profissional em produção está em repositórios privados — você pode ver as timelines e o detalhamento técnico desses projetos no meu [portfólio](https://gisellehoekveld.tech).
 
 ---
 
