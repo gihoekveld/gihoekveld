@@ -12,7 +12,7 @@
 
 Atuo no desenvolvimento, evolução e manutenção de sistemas em produção — de aplicações legadas a produtos completos construídos do zero ao deploy — com foco principal em backend e regras de negócio, somado à vivência nas demais camadas da aplicação (web e mobile).
 
-- 🏗️ **Arquitetura & Backend:** APIs REST, arquitetura em camadas desacopladas, microsserviços serverless/edge, processamento assíncrono por filas e regras complexas de negócio (pagamentos, assinaturas recorrentes, split de repasses e integrações BaaS).
+- 🏗️ **Arquitetura & Backend:** APIs REST, arquitetura em camadas, aplicações serverless na Cloudflare, processamento de eventos em segundo plano e regras de negócio (pagamentos, assinaturas recorrentes, split de repasses e integrações BaaS).
 - 📱 **Web & Mobile:** Construção de painéis administrativos, checkouts, sites públicos e aplicativos Android/iOS.
 - 🤖 **IA na Engenharia de Software:** Uso estruturado de ferramentas e fluxos agênticos de IA (engenharia de contexto e *Agent Skills*) para acelerar entregas, revisões e padronização arquitetural — sempre com análise crítica e responsabilidade técnica.
 - 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas (ADS) no **IFSP** (Técnica em Informática para Internet pelo IFSP).
