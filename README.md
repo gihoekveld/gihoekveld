@@ -16,7 +16,7 @@ Atuo no desenvolvimento, evolução e manutenção de sistemas em produção —
 - 📱 **Web & Mobile:** Construção de painéis administrativos, checkouts, sites públicos e aplicativos Android/iOS.
 - 🤖 **IA na Engenharia de Software:** Uso estruturado de ferramentas e fluxos agênticos de IA (engenharia de contexto e *Agent Skills*) para acelerar entregas, revisões e padronização arquitetural — sempre com análise crítica e responsabilidade técnica.
 - 🎓 **Formação:** Cursando Análise e Desenvolvimento de Sistemas (ADS) no **IFSP** (Técnica em Informática para Internet pelo IFSP).
-- 📍 **Disponibilidade:** Aberta a novas oportunidades — **Presencial no Litoral Norte de SP** ou **Remoto / Híbrido** para outras regiões (CLT ou PJ).
+- 📍 **Disponibilidade:** Aberta a novas oportunidades — **Presencial no Litoral Norte de SP** ou **Remoto** para outras regiões.
 
 ---
 
